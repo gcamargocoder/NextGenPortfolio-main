@@ -7,6 +7,7 @@ import { Heart } from "lucide-react";
 import * as Icons from "lucide-react";
 import Link from "next/link";
 import { LucideIcon } from "lucide-react";
+import Image from "next/image";
 
 export function Footer() {
   const socials = getSocialLinks();
@@ -32,8 +33,11 @@ export function Footer() {
     <footer className="bg-card py-12 mt-12">
       <div className="container mx-auto px-4">
         <div className="flex flex-col items-center justify-center">
-          <Link href="/" className="text-xl font-bold mb-6">
-            {personalInfo.name.split(' ')[0]}<span className="text-primary">{personalInfo.name.split(' ')[1] || ''}</span>
+          <Link href="/" className="flex items-center gap-3 mb-6">
+            <Image src="/images/logo-dark.png" alt={personalInfo.brand} width={44} height={44} className="h-11 w-auto" />
+            <span className="text-xl font-bold">
+              GC<span className="text-primary">-Sys</span>
+            </span>
           </Link>
 
           <motion.div 
@@ -74,10 +78,7 @@ export function Footer() {
             transition={{ duration: 0.5 }}
             viewport={{ once: true }}
           >
-            <p className="mb-2 flex items-center justify-center">
-              Feito com ❤️ por {personalInfo.name}
-            </p>
-            <p>&copy; {currentYear} Todos os direitos reservados.</p>
+            <p>&copy; {currentYear} {personalInfo.brand}. Todos os direitos reservados.</p>
           </motion.div>
         </div>
       </div>
