@@ -9,6 +9,7 @@ import { getPersonalInfo } from '@/lib/config';
 import { Toaster } from '@/components/ui/toaster';
 import { LoadingAnimation } from '@/components/loading-animation';
 import { ScrollIndicator } from '@/components/scroll-indicator';
+import { assetPath } from '@/lib/asset-path';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   title: personalInfo.brand,
   description: personalInfo.bio,
   icons: {
-    icon: "/images/favicon.png",
+    icon: assetPath("/images/favicon.png"),
   },
 };
 

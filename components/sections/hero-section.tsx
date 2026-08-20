@@ -9,6 +9,7 @@ import Image from "next/image";
 import { CodeTypingCard } from "@/components/code-typing-card";
 import { MouseTilt } from "@/components/mouse-tilt";
 import { cn } from "@/lib/utils";
+import { assetPath } from "@/lib/asset-path";
 import { LucideIcon } from "lucide-react";
 
 export function HeroSection() {
@@ -49,7 +50,7 @@ export function HeroSection() {
           >
             <motion.div variants={item}>
               <Image
-                src="/images/logo-horizontal.jpg"
+                src={assetPath("/images/logo-horizontal.jpg")}
                 alt={`${personalInfo.brand} logo`}
                 width={1600}
                 height={800}
@@ -125,7 +126,7 @@ export function HeroSection() {
               <div className="w-72 sm:w-80 md:w-96 aspect-[4/5]">
                 <MouseTilt className="relative w-full h-full rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/profile.png"
+                    src={assetPath("/images/profile.png")}
                     alt={personalInfo.name}
                     fill
                     className="object-cover"

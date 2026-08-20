@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
 import { getPersonalInfo } from "@/lib/config";
+import { assetPath } from "@/lib/asset-path";
 
 interface NavItem {
   label: string;
@@ -88,7 +89,7 @@ export function Navbar() {
             className="flex items-center gap-2"
           >
             <Image
-              src="/images/logo-horizontal.jpg"
+              src={assetPath("/images/logo-horizontal.jpg")}
               alt={`${personalInfo.brand} logo`}
               width={1600}
               height={800}

@@ -1,8 +1,14 @@
+const isGithubPages = process.env.DEPLOY_TARGET === 'gh-pages';
+const basePath = isGithubPages ? '/NextGenPortfolio-main' : '';
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/NextGenPortfolio-main',
-  assetPrefix: '/NextGenPortfolio-main/',
+  basePath,
+  assetPrefix: basePath ? `${basePath}/` : undefined,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
   eslint: {
     ignoreDuringBuilds: true,
   },

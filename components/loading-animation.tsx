@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import { getPersonalInfo } from "@/lib/config";
+import { assetPath } from "@/lib/asset-path";
 
 export function LoadingAnimation() {
   const [isLoading, setIsLoading] = useState(true);
@@ -73,7 +74,7 @@ export function LoadingAnimation() {
               className="mb-2"
             >
               <Image
-                src="/images/logo-horizontal.jpg"
+                src={assetPath("/images/logo-horizontal.jpg")}
                 alt={`${personalInfo.brand} logo`}
                 width={1600}
                 height={800}

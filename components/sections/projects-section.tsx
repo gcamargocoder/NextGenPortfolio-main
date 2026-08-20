@@ -13,6 +13,7 @@ import { Github, ExternalLink, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { Project } from "@/config/types";
 import { cn } from "@/lib/utils";
+import { assetPath } from "@/lib/asset-path";
 
 export function ProjectsSection() {
   const allProjects = getProjects();
@@ -108,7 +109,7 @@ function ProjectCard({ project, onSelect }: ProjectCardProps) {
     <Card className="group overflow-hidden flex flex-col card-interactive">
       <div className="relative h-48 overflow-hidden">
         <Image
-          src={project.imageUrl}
+          src={assetPath(project.imageUrl)}
           alt={project.title}
           fill
           style={{ objectFit: "cover" }}
@@ -184,7 +185,7 @@ function ProjectDialog({ project, onClose }: ProjectDialogProps) {
 
         <div className="relative h-64 md:h-80 mt-4 rounded-md overflow-hidden">
           <Image
-            src={project.imageUrl}
+            src={assetPath(project.imageUrl)}
             alt={project.title}
             fill
             style={{ objectFit: "cover" }}

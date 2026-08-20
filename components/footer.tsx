@@ -8,6 +8,7 @@ import * as Icons from "lucide-react";
 import Link from "next/link";
 import { LucideIcon } from "lucide-react";
 import Image from "next/image";
+import { assetPath } from "@/lib/asset-path";
 
 export function Footer() {
   const socials = getSocialLinks();
@@ -34,7 +35,7 @@ export function Footer() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col items-center justify-center">
           <Link href="/" className="flex items-center gap-3 mb-6">
-            <Image src="/images/logo-dark.png" alt={personalInfo.brand} width={44} height={44} className="h-11 w-auto" />
+            <Image src={assetPath("/images/logo-dark.png")} alt={personalInfo.brand} width={44} height={44} className="h-11 w-auto" />
             <span className="text-xl font-bold">
               GC<span className="text-primary">-Sys</span>
             </span>
