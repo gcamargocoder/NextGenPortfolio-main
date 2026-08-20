@@ -1,0 +1,67 @@
+[
+  {
+    "id": "exp-1",
+    "company": "Freelance",
+    "position": "Desenvolvedor Full Stack (Autônomo)",
+    "duration": "Ago 2025 - Presente",
+    "startDate": "2025-08-01",
+    "description": "Desenvolvimento de sistemas SaaS completos para diferentes segmentos de mercado, com arquitetura multi-tenant e controle de acesso por usuário. Implementação de autenticação, dashboards, gestão de dados em tempo real, integração com APIs externas e sistemas de pagamento recorrente, estruturando aplicações escaláveis do front-end ao back-end.",
+    "technologies": ["JavaScript", "TypeScript", "React", "Node.js", "SaaS", "Multi-Tenant"],
+    "type": "work"
+  },
+  {
+    "id": "exp-2",
+    "company": "Camargo Eletricista",
+    "position": "Empreendedor Individual",
+    "duration": "Fev 2017 - Set 2025",
+    "startDate": "2017-02-01",
+    "endDate": "2025-09-30",
+    "description": "Diagnóstico e manutenção elétrica e de refrigeração em campo, com resolução de problemas críticos sob pressão e margem de erro zero. Gestão completa do negócio, atendimento ao cliente e organização de atividades operacionais — base do raciocínio analítico por causa raiz que aplico hoje ao desenvolvimento de software.",
+    "technologies": [],
+    "type": "work"
+  },
+  {
+    "id": "exp-3",
+    "company": "Serviço Social",
+    "position": "Palestrante",
+    "duration": "Jan 2005 - Set 2025",
+    "startDate": "2005-01-01",
+    "endDate": "2025-09-30",
+    "description": "Condução de apresentações e treinamentos para diferentes públicos, desenvolvendo habilidades de comunicação, oratória e engajamento, com adaptação de conteúdo conforme o perfil da audiência.",
+    "technologies": [],
+    "type": "work"
+  },
+  {
+    "id": "exp-4",
+    "company": "BinnaTex Confecções",
+    "position": "Vendedor Externo",
+    "duration": "Nov 2012 - Jul 2017",
+    "startDate": "2012-11-01",
+    "endDate": "2017-07-31",
+    "description": "Prospecção e gestão de carteira de clientes, elaboração de propostas comerciais e fechamento de vendas, identificação de oportunidades de negócio e expansão de mercado.",
+    "technologies": [],
+    "type": "work"
+  },
+  {
+    "id": "exp-5",
+    "company": "BinnaTex Confecções",
+    "position": "Líder de Equipe",
+    "duration": "Fev 1998 - Ago 2012",
+    "startDate": "1998-02-01",
+    "endDate": "2012-08-31",
+    "description": "Gestão de equipe e distribuição de atividades operacionais, controle de processos produtivos, organização de fluxo de trabalho, treinamento de novos colaboradores e elaboração de relatórios de desempenho.",
+    "technologies": [],
+    "type": "work"
+  },
+  {
+    "id": "exp-6",
+    "company": "Dev Club",
+    "position": "Programador Full Stack — FrontEnd | BackEnd | JavaScript | Node | React",
+    "duration": "Ago 2025 - Ago 2026",
+    "startDate": "2025-08-01",
+    "endDate": "2026-08-31",
+    "description": "Formação completa em desenvolvimento Full Stack, cobrindo front-end e back-end com JavaScript, Node.js e React, além de fundamentos de Git & GitHub e engenharia de prompt.",
+    "technologies": ["JavaScript", "Node.js", "React", "Git & GitHub"],
+    "type": "education"
+  }
+]

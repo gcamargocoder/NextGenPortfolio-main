@@ -1,0 +1,22 @@
+[
+  {
+    "platform": "GitHub",
+    "url": "https://github.com/gcamargocoder",
+    "icon": "Github"
+  },
+  {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/in/gilcamargo",
+    "icon": "Linkedin"
+  },
+  {
+    "platform": "Website",
+    "url": "https://portfolio-gilson.vercel.app",
+    "icon": "Globe"
+  },
+  {
+    "platform": "WhatsApp",
+    "url": "https://wa.me/5517982021849",
+    "icon": "MessageCircle"
+  }
+]

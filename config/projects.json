@@ -1,0 +1,56 @@
+[
+  {
+    "id": "project-tech-solution",
+    "title": "Tech Solution — SaaS de Refrigeração",
+    "description": "SaaS completo para técnicos de refrigeração, com módulo obrigatório de manutenção (PMOC), diagnóstico de falhas por marca e assistente de IA especialista em refrigeração.",
+    "longDescription": "Desenvolvido para resolver o processo manual de diagnóstico e manutenção enfrentado por instaladores de refrigeração e climatização. Inclui módulo de manutenção obrigatória (PMOC conforme a norma NBR 13971), base de dados de diagnóstico de falhas por marca de equipamento, ferramenta de referência de pressão-temperatura e um assistente de IA especializado em refrigeração para apoiar decisões técnicas em campo.",
+    "tags": ["React", "TypeScript", "Supabase", "IA"],
+    "imageUrl": "/images/projects/tech-solution.svg",
+    "featured": true
+  },
+  {
+    "id": "project-ei-garcom",
+    "title": "Ei Garçom — Gestão para Restaurantes",
+    "description": "Sistema de pedidos iniciado pelo próprio cliente, com painel para garçons e alertas de inatividade, eliminando a espera pelo atendimento.",
+    "longDescription": "Criado para resolver o atendimento lento em restaurantes, onde o cliente ficava esperando pelo garçom sem visibilidade das mesas. O sistema permite que o próprio cliente inicie o pedido pelo celular, oferece um painel para os garçons com as mesas abertas e alertas de inatividade após 10 minutos, além de notificações de pedidos e acompanhamento de vendas em tempo real para o proprietário.",
+    "tags": ["React", "Node.js", "Supabase", "Tempo Real"],
+    "imageUrl": "/images/projects/ei-garcom.svg",
+    "featured": true
+  },
+  {
+    "id": "project-marmita-go",
+    "title": "Marmita GO — SaaS de Delivery",
+    "description": "Substitui pedidos manuais via WhatsApp por um link automatizado de pedidos, com impressão automática na cozinha e status do pedido em tempo real.",
+    "longDescription": "Criado para eliminar o processo manual de pedidos de marmitas via WhatsApp, que não dava visibilidade ao cliente. A solução automatiza o link de pedido pelo WhatsApp, imprime automaticamente na cozinha em impressora térmica e permite o acompanhamento do status do pedido pelo cliente em tempo real.",
+    "tags": ["React", "Node.js", "Impressão Térmica"],
+    "imageUrl": "/images/projects/marmita-go.svg",
+    "featured": true
+  },
+  {
+    "id": "project-saas-barbearia",
+    "title": "SaaS Barbearia — Agendamento Online",
+    "description": "Agendamento direto pela plataforma, com painel do barbeiro, cupons de desconto, programa de fidelidade e gestão de capacidade.",
+    "longDescription": "Substitui o agendamento manual via WhatsApp, que exigia respostas constantes do barbeiro. O sistema permite agendamento direto pela plataforma, com painel de visão geral dos horários, cupons de desconto, programa de fidelidade e gestão de capacidade de atendimento — incluindo um módulo de IA para análise facial.",
+    "tags": ["React", "Supabase", "IA"],
+    "imageUrl": "/images/projects/saas-barbearia.svg",
+    "featured": true
+  },
+  {
+    "id": "project-tft-therapist",
+    "title": "Site Institucional — Terapeuta TFT",
+    "description": "Site profissional para uma terapeuta apresentar suas credenciais e abordagem terapêutica e atrair novos pacientes.",
+    "longDescription": "Desenvolvido para uma terapeuta que não tinha presença digital profissional. O site apresenta suas credenciais e sua abordagem de terapia (TFT), com foco em captação de novos pacientes.",
+    "tags": ["React", "Tailwind CSS"],
+    "imageUrl": "/images/projects/tft-therapist.svg",
+    "featured": false
+  },
+  {
+    "id": "project-portfolio-product-designer",
+    "title": "Portfolio — Product Designer",
+    "description": "Reconstrução completa do portfólio de uma designer de UI/UX, corrigindo bugs, responsividade mobile, performance e SEO.",
+    "longDescription": "O portfólio anterior da designer tinha bugs e responsividade mobile ruim. O projeto envolveu a reconstrução completa, com correções de scroll e responsividade, seções personalizadas e otimização de performance e SEO.",
+    "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "imageUrl": "/images/projects/portfolio-product-designer.svg",
+    "featured": false
+  }
+]

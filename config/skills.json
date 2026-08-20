@@ -1,0 +1,117 @@
+[
+  {
+    "name": "React",
+    "level": 90,
+    "category": "frontend"
+  },
+  {
+    "name": "Next.js",
+    "level": 85,
+    "category": "frontend"
+  },
+  {
+    "name": "JavaScript",
+    "level": 90,
+    "category": "frontend"
+  },
+  {
+    "name": "TypeScript",
+    "level": 85,
+    "category": "frontend"
+  },
+  {
+    "name": "HTML",
+    "level": 90,
+    "category": "frontend"
+  },
+  {
+    "name": "CSS",
+    "level": 85,
+    "category": "frontend"
+  },
+  {
+    "name": "Tailwind CSS",
+    "level": 85,
+    "category": "frontend"
+  },
+  {
+    "name": "Node.js",
+    "level": 85,
+    "category": "backend"
+  },
+  {
+    "name": "Supabase",
+    "level": 85,
+    "category": "backend"
+  },
+  {
+    "name": "PostgreSQL",
+    "level": 75,
+    "category": "backend"
+  },
+  {
+    "name": "Arquitetura Multi-Tenant",
+    "level": 85,
+    "category": "backend"
+  },
+  {
+    "name": "Integração de APIs",
+    "level": 85,
+    "category": "backend"
+  },
+  {
+    "name": "Autenticação & Controle de Acesso",
+    "level": 80,
+    "category": "backend"
+  },
+  {
+    "name": "Docker",
+    "level": 65,
+    "category": "devops"
+  },
+  {
+    "name": "Vercel",
+    "level": 85,
+    "category": "devops"
+  },
+  {
+    "name": "OpenAI",
+    "level": 80,
+    "category": "other"
+  },
+  {
+    "name": "Claude",
+    "level": 80,
+    "category": "other"
+  },
+  {
+    "name": "Desenvolvimento de SaaS",
+    "level": 90,
+    "category": "other"
+  },
+  {
+    "name": "Git & GitHub",
+    "level": 85,
+    "category": "other"
+  },
+  {
+    "name": "Engenharia de Prompt",
+    "level": 80,
+    "category": "other"
+  },
+  {
+    "name": "Python",
+    "level": 40,
+    "category": "other"
+  },
+  {
+    "name": "n8n",
+    "level": 45,
+    "category": "other"
+  },
+  {
+    "name": "Power BI",
+    "level": 30,
+    "category": "other"
+  }
+]
