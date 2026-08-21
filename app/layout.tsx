@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Navbar } from '@/components/navbar';
+import { MobileBottomNav } from '@/components/mobile-bottom-nav';
 import { ParticlesBackground } from '@/components/particles-background';
 import { Footer } from '@/components/footer';
 import { getPersonalInfo } from '@/lib/config';
@@ -42,8 +43,9 @@ export default function RootLayout({
           <ParticlesBackground />
           <Navbar />
           <ScrollIndicator />
-          <main className="min-h-screen">{children}</main>
+          <main className="min-h-screen pb-24 md:pb-0">{children}</main>
           <Footer />
+          <MobileBottomNav />
           <Toaster />
         </ThemeProvider>
       </body>

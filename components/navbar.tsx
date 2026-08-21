@@ -1,12 +1,11 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { Menu, X } from "lucide-react";
 import { getPersonalInfo } from "@/lib/config";
 import { assetPath } from "@/lib/asset-path";
 
@@ -25,7 +24,6 @@ const navItems: NavItem[] = [
 ];
 
 export function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { scrollY } = useScroll();
   const personalInfo = getPersonalInfo();
@@ -57,23 +55,7 @@ export function Navbar() {
     setScrolled(latest > 50);
   });
 
-  useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
-    
-    return () => {
-      document.body.style.overflow = "auto";
-    };
-  }, [isOpen]);
-
-  const toggleMenu = () => setIsOpen(!isOpen);
-  const closeMenu = () => setIsOpen(false);
-  
   return (
-    <>
     <motion.header
       className={cn(
         "fixed top-0 w-full z-50 backdrop-blur-sm transition-all duration-300",
@@ -81,7 +63,7 @@ export function Navbar() {
       )}
     >
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2" onClick={closeMenu}>
+        <Link href="/" className="flex items-center gap-2">
           <motion.span
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -137,59 +119,15 @@ export function Navbar() {
                   asChild
                   className="text-base font-medium rounded-full px-4 hover:bg-transparent"
                 >
-                  <Link href={item.href} onClick={closeMenu}>
+                  <Link href={item.href}>
                     {item.label}
                   </Link>
                 </Button>
               </motion.div>
             ))}
           </nav>
-
-          {/* Mobile Menu Toggle */}
-          <Button
-            variant="ghost"
-            size="icon"
-            className="block md:hidden"
-            onClick={toggleMenu}
-            aria-label="Toggle menu"
-          >
-            {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </Button>
         </div>
       </div>
     </motion.header>
-
-    {/* Mobile Navigation Menu */}
-    {isOpen && (
-      <motion.div
-        className="fixed inset-0 z-40 backdrop-blur-xl bg-background/95 flex flex-col pt-20 pb-6 px-4 md:hidden"
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        exit={{ opacity: 0, y: -20 }}
-        transition={{ duration: 0.2 }}
-      >
-        <nav className="flex flex-col gap-2">
-          {navItems.map((item, i) => (
-            <motion.div
-              key={item.label}
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.1 * i }}
-            >
-              <Button
-                variant="ghost"
-                asChild
-                className="w-full justify-start text-lg py-6"
-                onClick={closeMenu}
-              >
-                <Link href={item.href}>{item.label}</Link>
-              </Button>
-            </motion.div>
-          ))}
-        </nav>
-        <div className="mt-auto"></div>
-      </motion.div>
-    )}
-    </>
   );
 }
