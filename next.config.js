@@ -4,6 +4,7 @@ const basePath = isGithubPages ? '/NextGenPortfolio-main' : '';
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
+  trailingSlash: true,
   basePath,
   assetPrefix: basePath ? `${basePath}/` : undefined,
   env: {
