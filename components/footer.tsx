@@ -81,6 +81,25 @@ export function Footer() {
           >
             <p>&copy; {currentYear} {personalInfo.brand}. Todos os direitos reservados.</p>
           </motion.div>
+
+          <motion.div
+            className="mt-8 flex flex-col items-center gap-2"
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            viewport={{ once: true }}
+          >
+            <span className="text-xs uppercase tracking-widest text-muted-foreground">
+              Criado e desenvolvido por
+            </span>
+            <Image
+              src={assetPath("/images/logo-hero.jpg")}
+              alt={`${personalInfo.brand} - ${personalInfo.name}`}
+              width={1254}
+              height={789}
+              className="h-14 w-auto object-contain rounded-md"
+            />
+          </motion.div>
         </div>
       </div>
     </footer>

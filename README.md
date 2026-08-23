@@ -1,8 +1,6 @@
-# NextGen Portfolio Website
+# GC-Sys Portfolio
 
-A modern, animated portfolio website built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
-
-## **[Live Demo Version](https://nextgenportfolio.vercel.app)** 
+Portfólio pessoal de Gilson Camargo (GC-Sys), um site moderno e animado construído com Next.js, TypeScript, Tailwind CSS e Framer Motion.
 
 ## Requirements
 
