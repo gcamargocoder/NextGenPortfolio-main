@@ -44,10 +44,14 @@ export function MobileBottomNav() {
 
   useEffect(() => {
     moveGlow(active);
-    window.addEventListener("resize", () => moveGlow(active));
-    return () => window.removeEventListener("resize", () => moveGlow(active));
+  }, [active]);
+
+  useEffect(() => {
+    const handleResize = () => moveGlow(active);
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [active]);
 
   const handleClick = (index: number) => {
     setActive(index);

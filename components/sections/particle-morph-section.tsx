@@ -269,22 +269,22 @@ export function ParticleMorphSection() {
 
         <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
 
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-6">
-          <div className="relative w-full max-w-2xl h-56 md:h-64">
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 short:px-4">
+          <div className="relative w-full max-w-2xl h-56 md:h-64 short:h-32">
             {segments.map((seg, i) => (
               <div
                 key={seg.title}
                 ref={(el) => {
                   captionRefs.current[i] = el;
                 }}
-                className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center"
+                className="absolute inset-0 flex flex-col items-center justify-center gap-3 short:gap-1 text-center"
                 style={{ opacity: 0 }}
               >
-                <span className="text-[36px] md:text-[42px] uppercase tracking-[0.3em] text-primary font-semibold">
+                <span className="text-[36px] md:text-[42px] short:text-sm uppercase tracking-[0.3em] text-primary font-semibold">
                   {seg.eyebrow}
                 </span>
-                <h3 className="text-3xl md:text-5xl font-bold">{seg.title}</h3>
-                <p className="text-base md:text-lg text-muted-foreground max-w-md">
+                <h3 className="text-3xl md:text-5xl short:text-xl font-bold">{seg.title}</h3>
+                <p className="text-base md:text-lg short:text-xs text-muted-foreground max-w-md">
                   {seg.subtitle}
                 </p>
               </div>

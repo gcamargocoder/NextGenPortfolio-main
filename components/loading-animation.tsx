@@ -66,33 +66,21 @@ export function LoadingAnimation() {
           initial="initial"
           exit="exit"
         >
-          <div className="text-center mb-12">
-            <motion.div
-              variants={textVariants}
-              initial="initial"
-              animate="animate"
-              className="mb-2"
-            >
-              <Image
-                src={assetPath("/images/logo-horizontal.jpg")}
-                alt={`${personalInfo.brand} logo`}
-                width={1600}
-                height={800}
-                className="h-16 sm:h-20 md:h-24 w-auto mx-auto object-contain rounded-md"
-                priority
-              />
-            </motion.div>
-
-            <motion.p
-              className="text-muted-foreground text-lg"
-              variants={textVariants}
-              initial="initial"
-              animate="animate"
-              transition={{ delay: 0.2 }}
-            >
-              {personalInfo.title}
-            </motion.p>
-          </div>
+          <motion.div
+            variants={textVariants}
+            initial="initial"
+            animate="animate"
+            className="mb-12"
+          >
+            <Image
+              src={assetPath("/images/logo-loading.jpg")}
+              alt={`${personalInfo.brand} logo`}
+              width={1254}
+              height={1254}
+              className="h-48 sm:h-56 md:h-64 w-auto mx-auto object-contain"
+              priority
+            />
+          </motion.div>
           
           <motion.div 
             className="w-48 h-1 bg-primary/20 rounded-full overflow-hidden"

@@ -257,22 +257,22 @@ export function SkillsTunnelSection() {
       <div className="sticky top-0 h-screen w-full overflow-hidden bg-background">
         <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
 
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-6">
-          <div className="relative w-full max-w-md h-40 md:h-48">
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-6 short:px-4">
+          <div className="relative w-full max-w-md h-40 md:h-48 short:h-24">
             {skills.map((skill, i) => (
               <div
                 key={skill.name}
                 ref={(el) => {
                   captionRefs.current[i] = el;
                 }}
-                className="absolute inset-0 flex flex-col items-center justify-center gap-2 text-center"
+                className="absolute inset-0 flex flex-col items-center justify-center gap-2 short:gap-0.5 text-center"
                 style={{ opacity: 0 }}
               >
-                <span className="text-[36px] md:text-[42px] uppercase tracking-[0.3em] text-primary font-semibold">
+                <span className="text-[36px] md:text-[42px] short:text-sm uppercase tracking-[0.3em] text-primary font-semibold">
                   {CATEGORY_LABELS[skill.category]}
                 </span>
-                <h3 className="text-3xl md:text-5xl font-bold">{skill.name}</h3>
-                <span className="text-base md:text-lg text-muted-foreground">
+                <h3 className="text-3xl md:text-5xl short:text-xl font-bold">{skill.name}</h3>
+                <span className="text-base md:text-lg short:text-xs text-muted-foreground">
                   {skill.level}% de domínio
                 </span>
               </div>
@@ -280,13 +280,13 @@ export function SkillsTunnelSection() {
           </div>
         </div>
 
-        <div className="absolute top-24 left-1/2 -translate-x-1/2 text-center px-4">
-          <span className="text-[36px] md:text-[42px] uppercase tracking-[0.3em] text-muted-foreground">
+        <div className="absolute top-24 short:top-3 left-1/2 -translate-x-1/2 text-center px-4">
+          <span className="text-[36px] md:text-[42px] short:text-xs uppercase tracking-[0.3em] text-muted-foreground">
             Habilidades
           </span>
         </div>
 
-        <div className="hidden md:block absolute right-8 top-1/2 -translate-y-1/2 h-40 w-[3px] rounded-full bg-border overflow-hidden">
+        <div className="hidden md:block absolute right-8 top-1/2 -translate-y-1/2 h-40 short:h-24 w-[3px] rounded-full bg-border overflow-hidden">
           <div
             ref={railFillRef}
             className="w-full bg-primary rounded-full transition-[height] duration-150 ease-out"

@@ -50,11 +50,11 @@ export function HeroSection() {
           >
             <motion.div variants={item}>
               <Image
-                src={assetPath("/images/logo-horizontal.jpg")}
+                src={assetPath("/images/logo-hero.jpg")}
                 alt={`${personalInfo.brand} logo`}
-                width={1600}
-                height={800}
-                className="h-20 md:h-28 w-auto mx-auto lg:mx-0 mb-6 object-contain rounded-md"
+                width={1254}
+                height={789}
+                className="h-20 md:h-28 w-auto mx-auto lg:mx-0 mb-6 object-contain"
                 priority
               />
               <h1 className="text-4xl md:text-6xl lg:text-6xl font-bold mb-6">
